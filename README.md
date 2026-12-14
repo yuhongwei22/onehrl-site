@@ -3,7 +3,8 @@
 纯静态网站源码，包含 HTML、CSS、JavaScript、全部图片和论文 PDF，无需安装依赖或构建。
 
 - 展示网页：https://yuhongwei22.github.io/onehrl-site/
-- 源码仓库：https://github.com/yuhongwei22/onehrl-site
+- 方法代码：https://github.com/yuhongwei22/OneHRL
+- 网页源码：https://github.com/yuhongwei22/onehrl-site
 
 ## GitHub Pages
 
